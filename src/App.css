@@ -182,3 +182,210 @@
     border-right-color: var(--border);
   }
 }
+
+/* CLOUDWISE COMPLETE MODULES */
+
+.module-card {
+  background: #f8f8ff;
+  border: 1px solid #eceef4;
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  color: #6558e8;
+  text-align: left;
+}
+
+.module-card strong {
+  color: #20243a;
+  font-size: 12px;
+}
+
+.module-card span {
+  font-size: 10px;
+  color: #9295a7;
+}
+
+.module-card:hover {
+  border-color: #6558e8;
+  transform: translateY(-2px);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.form-actions .outline-btn {
+  width: auto;
+  margin: 0;
+  padding: 13px 20px;
+}
+
+.form-actions .primary-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.empty-state {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  color: #6558e8;
+}
+
+.empty-state h3 {
+  color: #20243a;
+}
+
+.empty-state p {
+  color: #9295a7;
+  font-size: 12px;
+}
+
+.empty-state .primary-btn {
+  margin-top: 8px;
+}
+
+.cost-inputs {
+  margin-top: 25px;
+}
+
+.cost-result h1 {
+  font-size: 35px;
+  color: #6558e8;
+  margin: 15px 0;
+}
+
+.scaling-field {
+  margin-top: 28px;
+}
+
+.scaling-field input {
+  accent-color: #6558e8;
+}
+
+.scaling-status {
+  padding: 22px;
+  background: #f3f1ff;
+  border-radius: 10px;
+  margin: 28px 0;
+}
+
+.scaling-status span {
+  color: #7770bd;
+  font-size: 11px;
+}
+
+.scaling-status h2 {
+  color: #6558e8;
+  margin: 10px 0;
+}
+
+.scenario-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eceef4;
+}
+
+.scenario-row strong {
+  font-size: 14px;
+}
+
+.scenario-row p {
+  color: #6558e8;
+  font-size: 11px;
+  margin: 8px 0;
+}
+
+.scenario-row span {
+  font-size: 10px;
+  color: #9295a7;
+}
+
+.delete-btn {
+  border: none;
+  color: #e35b68;
+  background: #fff0f1;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.delete-btn:hover {
+  background: #ffe0e3;
+}
+
+@media(max-width: 650px) {
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100% !important;
+  }
+
+  .module-card {
+    min-width: 0;
+  }
+}
+
+.comparison-list {
+  margin-top: 20px;
+}
+
+.comparison-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5px;
+  border-bottom: 1px solid #eceef4;
+  gap: 15px;
+}
+
+.comparison-row strong {
+  font-size: 13px;
+}
+
+.comparison-row p {
+  color: #9295a7;
+  font-size: 10px;
+  margin-top: 6px;
+}
+
+.comparison-price {
+  text-align: right;
+}
+
+.comparison-price strong {
+  display: block;
+  color: #6558e8;
+  font-size: 16px;
+}
+
+.best-label {
+  display: inline-block;
+  margin-top: 7px;
+  font-size: 9px;
+  color: #15966b;
+  background: #e5f8f0;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.cost-result h2 {
+  color: #6558e8;
+  margin: 10px 0;
+}
